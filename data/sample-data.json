@@ -1,0 +1,16 @@
+{
+  "records": [
+    { "citizenId": "99345-B", "department": "Agriculture", "program": "Crop Subsidy", "taxDueDays": 95, "status": "Late", "region": "Telangana" },
+    { "citizenId": "11872-D", "department": "Agriculture", "program": "Irrigation Grant", "taxDueDays": 12, "status": "Compliant", "region": "Andhra Pradesh" },
+    { "citizenId": "22011-G", "department": "Agriculture", "program": "Soil Health Card", "taxDueDays": 0, "status": "Compliant", "region": "Maharashtra" },
+    { "citizenId": "40291-H", "department": "Agriculture", "program": "Seed Support", "taxDueDays": 73, "status": "Late", "region": "Karnataka" },
+    { "citizenId": "87011-C", "department": "Education", "program": "Scholarship", "taxDueDays": 0, "status": "Compliant", "region": "Tamil Nadu" },
+    { "citizenId": "55310-E", "department": "Education", "program": "Adult Literacy", "taxDueDays": 130, "status": "Late", "region": "Odisha" },
+    { "citizenId": "77421-J", "department": "Education", "program": "STEM Grant", "taxDueDays": 8, "status": "Compliant", "region": "Kerala" },
+    { "citizenId": "11903-K", "department": "Education", "program": "School Meal", "taxDueDays": 64, "status": "Late", "region": "Delhi" },
+    { "citizenId": "44220-A", "department": "Urban Housing", "program": "Low-Income Housing", "taxDueDays": 62, "status": "Late", "region": "Gujarat" },
+    { "citizenId": "33190-F", "department": "Urban Housing", "program": "Rental Assistance", "taxDueDays": 0, "status": "Compliant", "region": "Rajasthan" },
+    { "citizenId": "66201-L", "department": "Urban Housing", "program": "Energy Credit", "taxDueDays": 18, "status": "Compliant", "region": "Punjab" },
+    { "citizenId": "90551-M", "department": "Urban Housing", "program": "Property Tax Relief", "taxDueDays": 210, "status": "Late", "region": "Uttar Pradesh" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "setuai-landing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static, text-first SetuAI landing and mock console",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html styles.css script.js login.html login.js query.html query.js dist/ && mkdir -p dist/data && cp data/sample-data.json dist/data/",
+    "preview": "npm run dev",
+    "start": "NODE_ENV=production node server.js"
+  }
+}

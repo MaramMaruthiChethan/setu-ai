@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SetuAI • Secure Query Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1221'/%3E%3Cpath d='M14 32c0-9.94 8.06-18 18-18s18 8.06 18 18-8.06 18-18 18' fill='none' stroke='%233fd0ff' stroke-width='4'/%3E%3Cpath d='M20 32c0-6.63 5.37-12 12-12s12 5.37 12 12-5.37 12-12 12' fill='none' stroke='%238bffb0' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23e8edf7'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">SetuAI Console</div>
+    <div class="nav-right">
+      <span class="pill" id="dept-label"></span>
+      <button class="btn ghost" id="logout-btn">Log out</button>
+    </div>
+  </header>
+
+  <main class="console">
+    <section class="panel">
+      <div class="panel__title">Natural language query</div>
+      <div class="card live">
+        <div class="live__controls">
+          <label for="nlq">Ask a question (cross-department)</label>
+          <textarea id="nlq" rows="3" placeholder="e.g., Which citizens have >60 day property tax dues and are on any subsidy?"></textarea>
+          <div class="preset-row" id="presets"></div>
+          <div class="actions">
+            <button class="btn primary" id="run-query">Run query</button>
+            <button class="btn ghost" id="export-csv">Export CSV</button>
+            <span class="hint">Mock interpreter/translator/query agents; filters depend on your department access.</span>
+          </div>
+        </div>
+        <div class="live__results">
+          <p class="muted" id="status-bar">Ready. Run a query or click a preset.</p>
+          <div class="table" id="results-table">
+            <div class="row head">
+              <span>Citizen ID</span><span>Department</span><span>Program</span><span>Tax Due Days</span><span>Status</span>
+            </div>
+          </div>
+          <p class="muted" id="result-note">No query yet. Pick a preset to see unified results.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="query.js"></script>
+</body>
+</html>

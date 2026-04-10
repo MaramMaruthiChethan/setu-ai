@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SetuAI • Autonomous Bridge for Legacy Government Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1221'/%3E%3Cpath d='M14 32c0-9.94 8.06-18 18-18s18 8.06 18 18-8.06 18-18 18' fill='none' stroke='%233fd0ff' stroke-width='4'/%3E%3Cpath d='M20 32c0-6.63 5.37-12 12-12s12 5.37 12 12-5.37 12-12 12' fill='none' stroke='%238bffb0' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23e8edf7'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">SetuAI</div>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#demo">Demo</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#contact">Contact</a>
+      <a class="btn ghost btn-inline" href="login.html">Console Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__badge">Text-first • No voice required</div>
+      <h1>Autonomous bridge for legacy government data.</h1>
+      <p class="lede">Unlock cross-departmental intelligence in seconds—without costly rewrites or manual schema wrangling.</p>
+      <div class="hero__cta">
+        <button class="btn primary" aria-label="Start a pilot">Start a pilot</button>
+        <button class="btn ghost" aria-label="View architecture" onclick="scrollToSection('solution')">See how it works</button>
+        <a class="btn ghost" aria-label="Go to secure console" href="login.html">Console login</a>
+      </div>
+    </section>
+
+    <section id="problem" class="panel">
+      <div class="panel__title">The legacy barrier</div>
+      <div class="grid two">
+        <div class="card">
+          <h3>$1 Trillion Problem</h3>
+          <ul>
+            <li>Critical services are slow, costly, and siloed because data is unusable.</li>
+            <li>90% of IT budget lost to maintenance instead of impact.</li>
+            <li>Incompatible formats block holistic views; manual mapping takes months.</li>
+            <li>Validated pain across global public sector programs.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What teams feel</h3>
+          <p>Policy owners wait for stitched reports. Citizens repeat paperwork. Engineers babysit ETL scripts instead of delivering insights.</p>
+          <p class="accent">SetuAI turns these fragmented systems into a single, queryable fabric.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="panel">
+      <div class="panel__title">Multi-agent architecture</div>
+      <div class="grid three">
+        <div class="card step">
+          <div class="step__label">01</div>
+          <h4>Interpreter Agent</h4>
+          <p>Understands the user’s natural-language intent and constraints.</p>
+        </div>
+        <div class="card step">
+          <div class="step__label">02</div>
+          <h4>Translator Agent</h4>
+          <p>Uses massive-context models (e.g., Gemini 1.5 Pro) to map thousands of schema lines autonomously.</p>
+          <p class="tiny">Cuts 80% of manual engineering with an autonomous schema loop.</p>
+        </div>
+        <div class="card step">
+          <div class="step__label">03</div>
+          <h4>Query Agent</h4>
+          <p>Executes optimized federated queries, returning harmonized results in seconds.</p>
+        </div>
+      </div>
+      <div class="card highlight">
+        <h3>Why it’s different</h3>
+        <ul class="pill-list">
+          <li>Bypasses costly rewrites</li>
+          <li>Fully autonomous schema mapping</li>
+          <li>Fastest, most scalable vs. manual ETL or rigid NLQ tools</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" id="how">
+      <div class="panel__title">Autonomous schema engine</div>
+      <div class="flow">
+        <div class="flow__item">
+          <h4>Ingest</h4>
+          <p>Connects to legacy RDBMS, CSV dumps, APIs, and document stores without migrations.</p>
+        </div>
+        <div class="flow__item">
+          <h4>Align</h4>
+          <p>Translator Agent builds crosswalks using high-context reasoning; iterates until coverage >95%.</p>
+        </div>
+        <div class="flow__item">
+          <h4>Query</h4>
+          <p>NL intent converted to federated SQL/graph queries; results unified and ranked.</p>
+        </div>
+        <div class="flow__item">
+          <h4>Govern</h4>
+          <p>Audit-ready logs, role-based redaction, anomaly detection planned in Phase 2.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="panel">
+      <div class="panel__title">NLQ demo</div>
+      <div class="card demo">
+        <div class="demo__input">
+          <p class="label">Input</p>
+          <p class="bubble">Which citizens receiving agricultural subsidies have pending property tax dues over 90 days?</p>
+        </div>
+        <div class="demo__output">
+          <p class="label">Unified output (&lt; 5s)</p>
+          <div class="table">
+            <div class="row head">
+              <span>Citizen ID</span><span>Subsidy</span><span>Due Date</span><span>Status</span>
+            </div>
+            <div class="row"><span>99345-B</span><span>Agricultural</span><span>2025-08-01</span><span>95 Days Late</span></div>
+            <div class="row"><span>87011-C</span><span>Educational</span><span>2025-11-20</span><span>Compliant</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="roadmap">
+      <div class="panel__title">Future vision</div>
+      <div class="grid two">
+        <div class="card">
+          <h3>Roadmap</h3>
+          <ul>
+            <li>Phase 2: Governance anomaly detection.</li>
+            <li>Phase 3: Citizen self-service NLQ.</li>
+          </ul>
+          <p class="muted tiny">Note: roadmap items are planned; current demo uses local mock data.</p>
+        </div>
+        <div class="card">
+          <h3>Today’s state</h3>
+          <ul>
+            <li>Text-only NLQ demo with departmental access control.</li>
+            <li>Mock datasets that can be swapped for real sources.</li>
+            <li>Model-agnostic; can plug into LLMs when available.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel cta" id="contact">
+      <div class="panel__title">Ready to pilot?</div>
+      <p>We’ll deploy a text-only prototype tailored to your schemas—no rip-and-replace.</p>
+      <div class="cta__actions">
+        <a class="btn primary" href="mailto:pilot@setuai.ai">Book a walkthrough</a>
+        <a class="btn ghost" href="#demo">See NLQ example</a>
+      </div>
+      <p class="footer-note">Contact: pilot@setuai.ai • GitHub: github.com/setuai</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

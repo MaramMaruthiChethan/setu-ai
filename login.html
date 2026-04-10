@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SetuAI • Secure Console Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1221'/%3E%3Cpath d='M14 32c0-9.94 8.06-18 18-18s18 8.06 18 18-8.06 18-18 18' fill='none' stroke='%233fd0ff' stroke-width='4'/%3E%3Cpath d='M20 32c0-6.63 5.37-12 12-12s12 5.37 12 12-5.37 12-12 12' fill='none' stroke='%238bffb0' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23e8edf7'/%3E%3C/svg%3E">
+</head>
+<body class="auth-bg">
+  <main class="auth">
+    <div class="auth__card">
+      <div class="auth__header">
+        <span class="brand">SetuAI</span>
+        <p class="muted">Restricted console. Department-based access.</p>
+      </div>
+      <form id="login-form" class="auth__form">
+        <label for="department">Department</label>
+        <select id="department" required>
+          <option value="">Select department</option>
+          <option value="Agriculture">Agriculture</option>
+          <option value="Education">Education</option>
+          <option value="Urban Housing">Urban Housing</option>
+        </select>
+
+        <label for="password">One-time passcode</label>
+        <input id="password" type="password" placeholder="Enter passcode" required>
+
+        <button type="submit" class="btn primary">Continue</button>
+        <p class="muted tiny">Demo credentials: Agriculture agri123 · Education edu123 · Urban Housing house123</p>
+        <p class="muted tiny"><a href="index.html">Back to overview</a></p>
+        <p class="error" id="login-error"></p>
+      </form>
+    </div>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
