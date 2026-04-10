@@ -1,6 +1,7 @@
-# SetuAI Demo
+# SetuAI 
 
-Text-only landing page plus secured console for department-scoped NL queries with optional LLM intent parsing.
+#Deployment 
+https://marammaruthichethan.github.io/setu-ai/
 
 ## Features
 - Landing page with roadmap and CTA.
@@ -69,3 +70,6 @@ Demo creds:
 - Do not commit your `.env` (already gitignored).
 - Tokens default to a demo secret; set `SETUAI_SECRET` for any real use.
 - Rate limiting and HTTPS termination should be added before production exposure.
+
+#License
+ License: MIT
