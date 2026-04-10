@@ -1,7 +1,8 @@
-# SetuAI 
+# SetuAI Demo
+Live: https://marammaruthichethan.github.io/setu-ai/ · License: MIT
 
-#Deployment 
-https://marammaruthichethan.github.io/setu-ai/
+## Deployment
+- Static UI: https://marammaruthichethan.github.io/setu-ai/
 
 ## Features
 - Landing page with roadmap and CTA.
@@ -13,12 +14,20 @@ https://marammaruthichethan.github.io/setu-ai/
 ## Architecture (high level)
 ```mermaid
 flowchart LR
-  user[User Browser] -- HTTPS --> front[Static UI (GH Pages/dist)]
-  front -- /api/auth/login, /api/query/chat --> api[Node Server]
-  api -- verifies --> auth[HMAC token signer]
-  api -- reads/writes --> data[(In-memory dataset\nseeded from JSON)]
-  api -- optional intent --> llm[(OpenAI Chat API\nfunction/tool call)]
-  api -- audit --> log[(logs/queries.log)]
+  U(User Browser)
+  F(Static UI - GitHub Pages / dist)
+  A(Node Server: auth + query)
+  T(HMAC token signer)
+  D(In-memory dataset - JSON seed)
+  L(OpenAI Chat API - optional)
+  G(logs/queries.log)
+
+  U -->|HTTPS| F
+  F -->|/api/auth/login, /api/query/chat| A
+  A --> T
+  A --> D
+  A -. optional intent .-> L
+  A --> G
 ```
 
 ## How it works
@@ -70,6 +79,3 @@ Demo creds:
 - Do not commit your `.env` (already gitignored).
 - Tokens default to a demo secret; set `SETUAI_SECRET` for any real use.
 - Rate limiting and HTTPS termination should be added before production exposure.
-
-#License
- License: MIT
