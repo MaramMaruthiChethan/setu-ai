@@ -40,7 +40,8 @@ flowchart LR
 
 ## Quick start (local)
 ```bash
-cd /Users/maruthichethan/Desktop/setuai
+git clone https://github.com/MaramMaruthiChethan/setu-ai.git
+cd setu-ai
 echo 'OPENAI_API_KEY=your-key' > .env   # optional; omit to use heuristic
 echo 'SETUAI_SECRET=change-me' >> .env  # optional custom signing secret
 npm run dev
@@ -51,6 +52,8 @@ Demo creds:
 - Agriculture / agri123
 - Education / edu123
 - Urban Housing / house123
+
+Demo only. These are sample credentials for the public prototype and must not be reused for any real system.
 
 ## Commands
 - `npm run dev` – serve static files + API.
